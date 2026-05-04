@@ -1,2 +1,2 @@
 # Demo-project
-Demo project it is 
+Demo project it is.
